@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "forest-fog",
+      "file": "forest-fog.webp",
+      "title": "雾里的森林",
+      "category": "forest",
+      "categoryLabel": "森林",
+      "date": "2026.11.26",
+      "description": "早上六点二十，雾还没有散，树把自己藏了一半。",
+      "alt": "低饱和奶油绿的浓雾森林，远处树影朦胧，清晨柔光穿过枝叶"
+    },
+    {
+      "id": "cloud-meadow",
+      "file": "cloud-meadow.webp",
+      "title": "云霞落进草坡",
+      "category": "dream",
+      "categoryLabel": "梦境",
+      "date": "2026.11.24",
+      "description": "粉色掉进绿色里，也没有人觉得不对。",
+      "alt": "粉色云霞低垂的梦境草坡，淡绿草地与远山，柔和pastel色调"
+    },
+    {
+      "id": "mist-path",
+      "file": "mist-path.webp",
+      "title": "清晨的小径",
+      "category": "light",
+      "categoryLabel": "云与光",
+      "date": "2026.11.22",
+      "description": "走进去的时候会想，前面应该有人在等我。",
+      "alt": "薄雾中的森林小径，逆光穿过树干，草地泛着柔和光斑"
+    },
+    {
+      "id": "candy-dream",
+      "file": "candy-dream.webp",
+      "title": "糖纸里的云",
+      "category": "dream",
+      "categoryLabel": "梦境",
+      "date": "2026.11.19",
+      "description": "把糖吃完，纸留着，云就住进去了。",
+      "alt": "浅蓝与奶油绿渐变的糖纸质透明质感画面，漂浮的白色小云朵与光点"
+    },
+    {
+      "id": "window-morning",
+      "file": "window-morning.webp",
+      "title": "窗台与远处的树",
+      "category": "light",
+      "categoryLabel": "云与光",
+      "date": "2026.11.15",
+      "description": "窗玻璃是暖的，远处的树还在雾里。",
+      "alt": "晨雾中的窗台，奶白窗框与远处朦胧树影，淡绿光线落在石台"
+    }
+  ]
+}

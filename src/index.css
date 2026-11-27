@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+/* =========================================================
+   自留地 · 设计令牌（淡绿 + 手账拼贴 + 梦境）
+   ========================================================= */
+@theme {
+  --color-mint-50: #fafdf7;
+  --color-mint-100: #edf5e5;
+  --color-mint-200: #dcebd1;
+  --color-mint-300: #cfe2c5;
+  --color-mint-400: #b6cfa9;
+
+  --color-paper: #fbfbf5;
+  --color-paper-deep: #f4f2e9;
+  --color-ink: #2e3a32;
+  --color-ink-soft: #5b6a5e;
+  --color-ink-faint: #8b968b;
+
+  --color-sage: #79956f;
+  --color-sage-deep: #5e7b57;
+  --color-gold: #a99565;
+  --color-gold-soft: rgba(169, 149, 101, 0.34);
+  --color-pink: #ebd3d6;
+  --color-air: #cbd9e0;
+
+  --font-serif: "Songti SC", "Noto Serif SC", "Noto Serif CJK SC",
+    "Source Han Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--color-mint-100);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+/* ---------- 手撕纸 ---------- */
+.paper {
+  position: relative;
+  background: linear-gradient(
+    160deg,
+    #fffefb 0%,
+    var(--color-paper) 55%,
+    var(--color-paper-deep) 100%
+  );
+  clip-path: polygon(
+    2px 0,
+    calc(100% - 4px) 2px,
+    calc(100% - 1px) 26px,
+    100% 62px,
+    100% calc(100% - 3px),
+    calc(100% - 8px) 100%,
+    62% 100%,
+    38% calc(100% - 2px),
+    4% 100%,
+    0 calc(100% - 6px),
+    1px 68%,
+    0 30px,
+    3px 8px
+  );
+  box-shadow: inset 0 0 0 1px rgba(169, 149, 101, 0.16);
+  filter: drop-shadow(0 24px 36px rgba(64, 84, 62, 0.22))
+    drop-shadow(0 2px 3px rgba(64, 84, 62, 0.1));
+}
+
+/* 纸张颗粒 */
+.paper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.24;
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='1'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23p)' opacity='.22'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+/* ---------- 和纸胶带 ---------- */
+.tape {
+  position: absolute;
+  width: 88px;
+  height: 24px;
+  z-index: 2;
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(216, 230, 208, 0.55) 0 7px,
+    rgba(255, 255, 255, 0.5) 7px 14px
+  );
+  border-left: 1px solid rgba(255, 255, 255, 0.35);
+  border-right: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  opacity: 0.82;
+}
+.tape-left {
+  top: -8px;
+  left: 26px;
+  transform: rotate(-5deg);
+}
+.tape-right {
+  top: -7px;
+  right: 30px;
+  width: 72px;
+  transform: rotate(4deg);
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(235, 211, 214, 0.55) 0 7px,
+    rgba(255, 255, 255, 0.5) 7px 14px
+  );
+}
+.tape-center {
+  top: -8px;
+  left: 50%;
+  width: 82px;
+  transform: translateX(-50%) rotate(-2deg);
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(203, 217, 224, 0.5) 0 7px,
+    rgba(255, 255, 255, 0.5) 7px 14px
+  );
+}
+
+/* ---------- 阅读页排版 ---------- */
+.reader-body p {
+  font-family: var(--font-serif);
+  font-size: 1.03rem;
+  line-height: 2.15;
+  letter-spacing: 0.03em;
+  color: #38413a;
+  margin: 0 0 1.5em;
+  text-indent: 2em;
+}
+.reader-body p:first-of-type {
+  text-indent: 0;
+}
+.reader-body p:first-of-type::first-letter {
+  font-size: 2.5em;
+  line-height: 0.92;
+  float: left;
+  padding: 0.06em 0.14em 0 0;
+  color: var(--color-sage);
+}
+.reader-body h2,
+.reader-body h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  margin: 2em 0 0.9em;
+  color: var(--color-ink);
+}
+
+@media (max-width: 640px) {
+  .reader-body p {
+    font-size: 0.97rem;
+    line-height: 2.05;
+  }
+}
+
+/* 滚动条淡绿 */
+::selection {
+  background: var(--color-mint-200);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- 背景纹理 ---------- */
+.grain-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  opacity: 0.2;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+.hero-veil {
+  background: linear-gradient(
+    180deg,
+    rgba(247, 251, 243, 0.72) 0%,
+    rgba(245, 250, 240, 0.42) 34%,
+    rgba(240, 247, 234, 0.16) 62%,
+    rgba(236, 244, 229, 0) 88%,
+    rgba(236, 244, 229, 0) 100%
+  );
+}
+
+/* ---------- 手绘图样 ---------- */
+.grass-strip {
+  background-image: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='110' viewBox='0 0 140 110'%3E%3Cg fill='none' stroke='%2397B08C' stroke-width='1.1' opacity='.65'%3E%3Cpath d='M8 110 C10 88 14 76 12 58'/%3E%3Cpath d='M22 110 C26 90 32 80 38 70'/%3E%3Cpath d='M40 110 C40 92 42 82 40 66'/%3E%3Cpath d='M56 110 C60 90 66 78 72 68'/%3E%3Cpath d='M76 110 C76 90 74 80 70 64'/%3E%3Cpath d='M92 110 C96 92 102 82 110 74'/%3E%3Cpath d='M112 110 C112 90 110 80 108 62'/%3E%3Cpath d='M128 110 C132 92 136 84 140 78'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center bottom;
+  background-size: 140px 110px;
+  height: 110px;
+  opacity: 0.55;
+}
+
+@media (max-width: 640px) {
+  .grass-strip {
+    height: 76px;
+    background-size: 104px 76px;
+    opacity: 0.36;
+  }
+}

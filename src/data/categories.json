@@ -1,0 +1,11 @@
+{
+  "image": [
+    { "id": "dream", "label": "梦境" },
+    { "id": "forest", "label": "森林" },
+    { "id": "light", "label": "云与光" }
+  ],
+  "article": [
+    { "id": "short", "label": "短篇" },
+    { "id": "essay", "label": "随笔" }
+  ]
+}
