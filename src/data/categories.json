@@ -3,7 +3,8 @@
     { "id": "dream", "label": "梦境" },
     { "id": "forest", "label": "森林" },
     { "id": "light", "label": "云与光" },
-    { "id": "room", "label": "室内" }
+    { "id": "room", "label": "室内" },
+    { "id": "comic", "label": "漫画" }
   ],
   "article": [
     { "id": "short", "label": "短篇" },

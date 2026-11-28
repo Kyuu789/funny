@@ -5,14 +5,22 @@ import type { GalleryItem } from '../lib/types'
 
 interface Props {
   items: GalleryItem[]
-  index: number
+  workIndex: number
+  imgIndex: number
   onClose: () => void
   onStep: (delta: number) => void
 }
 
-export default function Lightbox({ items, index, onClose, onStep }: Props) {
-  const open = index >= 0
-  const current = open ? items[index] : undefined
+export default function Lightbox({
+  items,
+  workIndex,
+  imgIndex,
+  onClose,
+  onStep,
+}: Props) {
+  const open = workIndex >= 0
+  const current: GalleryItem | undefined = open ? items[workIndex] : undefined
+  const total = current?.files.length ?? 1
 
   const handleKey = useCallback(
     (event: KeyboardEvent) => {
@@ -51,7 +59,7 @@ export default function Lightbox({ items, index, onClose, onStep }: Props) {
           aria-label={current.title}
         >
           <motion.figure
-            key={current.id}
+            key={`${current.id}-${imgIndex}`}
             initial={{ opacity: 0, scale: 0.97 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.97 }}
@@ -60,13 +68,18 @@ export default function Lightbox({ items, index, onClose, onStep }: Props) {
             onClick={(event) => event.stopPropagation()}
           >
             <img
-              src={imageUrl(current.file)}
+              src={imageUrl(current.files[imgIndex])}
               alt={current.alt}
               className="max-h-[72vh] max-w-full object-contain shadow-[0_30px_70px_rgba(0,0,0,.45)]"
             />
             <figcaption className="text-center text-[#FAFDF7]">
               <span className="block font-serif text-[17px] tracking-[.1em]">
                 {current.title}
+                {total > 1 && (
+                  <span className="ml-2 font-sans text-[11px] tracking-[.2em] text-[#FAFDF7]/55">
+                    {imgIndex + 1} / {total}
+                  </span>
+                )}
               </span>
               <span className="mt-1 block text-[12px] tracking-[.14em] text-[#FAFDF7]/65">
                 {current.description} · {current.date}

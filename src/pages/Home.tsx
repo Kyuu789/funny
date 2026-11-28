@@ -15,7 +15,7 @@ export default function Home() {
   const { hero, sections } = site
   const previewImages = useMemo(() => galleryItems.slice(0, 3), [])
   const previewArticles = useMemo(() => articles.slice(0, 2), [])
-  const [lightbox, setLightbox] = useState(-1)
+  const [lightbox, setLightbox] = useState({ work: -1, img: 0 })
 
   const fade = (delay: number) =>
     reduced
@@ -113,7 +113,11 @@ export default function Home() {
           <div className="mt-10 columns-1 gap-5 sm:columns-2 lg:columns-3 lg:gap-8">
             {previewImages.map((item, index) => (
               <Reveal key={item.id} delay={index * 0.06}>
-                <ImageCard item={item} index={index} onOpen={setLightbox} />
+                <ImageCard
+                  item={item}
+                  index={index}
+                  onOpen={(i) => setLightbox({ work: i, img: 0 })}
+                />
               </Reveal>
             ))}
           </div>
@@ -165,12 +169,24 @@ export default function Home() {
 
       <Lightbox
         items={previewImages}
-        index={lightbox}
-        onClose={() => setLightbox(-1)}
+        workIndex={lightbox.work}
+        imgIndex={lightbox.img}
+        onClose={() => setLightbox({ work: -1, img: 0 })}
         onStep={(delta) =>
-          setLightbox((current) =>
-            (current + delta + previewImages.length) % previewImages.length,
-          )
+          setLightbox((current) => {
+            if (current.work < 0 || !previewImages.length) return current
+            const work = previewImages[current.work]
+            const nextImg = current.img + delta
+            if (nextImg >= 0 && nextImg < work.files.length) {
+              return { work: current.work, img: nextImg }
+            }
+            const nextWork =
+              (current.work + delta + previewImages.length) % previewImages.length
+            return {
+              work: nextWork,
+              img: delta > 0 ? 0 : previewImages[nextWork].files.length - 1,
+            }
+          })
         }
       />
     </>

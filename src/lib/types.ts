@@ -64,7 +64,8 @@ export interface SiteData {
 
 export interface GalleryItem {
   id: string
-  file: string
+  /** 一个作品可以包含多张图，第一张作为封面 */
+  files: string[]
   title: string
   category: string
   categoryLabel: string

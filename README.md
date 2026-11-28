@@ -75,12 +75,12 @@ for f in *.png *.jpg; do
 done
 ```
 
-3. 在 `src/data/gallery.json` 的 `items` 数组里加一条（越靠前越显眼，首页只取前 3 条）：
+3. 在 `src/data/gallery.json` 的 `items` 数组里加一条（越靠前越显眼，首页只取前 3 条）。`files` 可以放多张图，**第一张就是封面**，灯箱里左右键会在同一作品内翻页：
 
 ```json
 {
   "id": "20261128-mist-01",
-  "file": "20261128-mist-01.webp",
+  "files": ["20261128-mist-01.webp"],
   "title": "雾里的森林",
   "category": "forest",
   "categoryLabel": "森林",

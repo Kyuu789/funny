@@ -1,64 +1,90 @@
 {
   "items": [
     {
+      "id": "boot-creed",
+      "files": [
+        "boot-creed-1.webp",
+        "boot-creed-2.webp",
+        "boot-creed-3.webp"
+      ],
+      "title": "行不改「鞋」",
+      "category": "comic",
+      "categoryLabel": "漫画",
+      "date": "2026.11.28",
+      "description": "老爹鞋退场，靴子登基；行不改名，坐不改鞋。",
+      "alt": "三个画面：神明般抱着长靴的女人与哭泣的老爹鞋雕像、老爹鞋到靴子的蜕变对照、靴子加冕与老爹鞋葬礼的分镜漫画"
+    },
+    {
       "id": "bullfrog-home",
-      "file": "bullfrog-home.webp",
       "title": "牛蛙之家",
       "category": "room",
       "categoryLabel": "室内",
       "date": "2026.11.28",
       "description": "沙发上抱着靴子的人，把整个下午都抱住了。",
-      "alt": "卡通风格的温馨客厅，紫色沙发与格子毯，满墙相框、木楼梯与暖黄台灯，沙发上的女人抱着棕色长靴，周围飘着粉色爱心"
+      "alt": "卡通风格的温馨客厅，紫色沙发与格子毯，满墙相框、木楼梯与暖黄台灯，沙发上的女人抱着棕色长靴，周围飘着粉色爱心",
+      "files": [
+        "bullfrog-home.webp"
+      ]
     },
     {
       "id": "forest-fog",
-      "file": "forest-fog.webp",
       "title": "雾里的森林",
       "category": "forest",
       "categoryLabel": "森林",
       "date": "2026.11.26",
       "description": "早上六点二十，雾还没有散，树把自己藏了一半。",
-      "alt": "低饱和奶油绿的浓雾森林，远处树影朦胧，清晨柔光穿过枝叶"
+      "alt": "低饱和奶油绿的浓雾森林，远处树影朦胧，清晨柔光穿过枝叶",
+      "files": [
+        "forest-fog.webp"
+      ]
     },
     {
       "id": "cloud-meadow",
-      "file": "cloud-meadow.webp",
       "title": "云霞落进草坡",
       "category": "dream",
       "categoryLabel": "梦境",
       "date": "2026.11.24",
       "description": "粉色掉进绿色里，也没有人觉得不对。",
-      "alt": "粉色云霞低垂的梦境草坡，淡绿草地与远山，柔和pastel色调"
+      "alt": "粉色云霞低垂的梦境草坡，淡绿草地与远山，柔和pastel色调",
+      "files": [
+        "cloud-meadow.webp"
+      ]
     },
     {
       "id": "mist-path",
-      "file": "mist-path.webp",
       "title": "清晨的小径",
       "category": "light",
       "categoryLabel": "云与光",
       "date": "2026.11.22",
       "description": "走进去的时候会想，前面应该有人在等我。",
-      "alt": "薄雾中的森林小径，逆光穿过树干，草地泛着柔和光斑"
+      "alt": "薄雾中的森林小径，逆光穿过树干，草地泛着柔和光斑",
+      "files": [
+        "mist-path.webp"
+      ]
     },
     {
       "id": "candy-dream",
-      "file": "candy-dream.webp",
       "title": "糖纸里的云",
       "category": "dream",
       "categoryLabel": "梦境",
       "date": "2026.11.19",
       "description": "把糖吃完，纸留着，云就住进去了。",
-      "alt": "浅蓝与奶油绿渐变的糖纸质透明质感画面，漂浮的白色小云朵与光点"
+      "alt": "浅蓝与奶油绿渐变的糖纸质透明质感画面，漂浮的白色小云朵与光点",
+      "files": [
+        "candy-dream.webp"
+      ]
     },
     {
       "id": "window-morning",
-      "file": "window-morning.webp",
       "title": "窗台与远处的树",
       "category": "light",
       "categoryLabel": "云与光",
       "date": "2026.11.15",
       "description": "窗玻璃是暖的，远处的树还在雾里。",
-      "alt": "晨雾中的窗台，奶白窗框与远处朦胧树影，淡绿光线落在石台"
+      "alt": "晨雾中的窗台，奶白窗框与远处朦胧树影，淡绿光线落在石台",
+      "files": [
+        "window-morning.webp"
+      ]
     }
   ]
 }

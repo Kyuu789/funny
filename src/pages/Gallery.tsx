@@ -10,7 +10,7 @@ const ALL = 'all'
 
 export default function Gallery() {
   const [active, setActive] = useState<string>(ALL)
-  const [lightbox, setLightbox] = useState(-1)
+  const [lightbox, setLightbox] = useState({ work: -1, img: 0 })
 
   const items = useMemo(
     () =>
@@ -36,7 +36,7 @@ export default function Gallery() {
                 type="button"
                 onClick={() => {
                   setActive(cat.id)
-                  setLightbox(-1)
+                  setLightbox({ work: -1, img: 0 })
                 }}
                 className={[
                   'border px-4 py-1.5 text-[12px] tracking-[.16em] transition',
@@ -54,7 +54,7 @@ export default function Gallery() {
         <div className="mt-8 columns-1 gap-5 sm:columns-2 lg:columns-3 lg:gap-8">
           {items.map((item, index) => (
             <Reveal key={`${active}-${item.id}`} delay={index * 0.05}>
-              <ImageCard item={item} index={index} onOpen={setLightbox} />
+              <ImageCard item={item} index={index} onOpen={(index) => setLightbox({ work: index, img: 0 })} />
             </Reveal>
           ))}
         </div>
@@ -68,12 +68,23 @@ export default function Gallery() {
 
       <Lightbox
         items={items}
-        index={lightbox}
-        onClose={() => setLightbox(-1)}
+        workIndex={lightbox.work}
+        imgIndex={lightbox.img}
+        onClose={() => setLightbox({ work: -1, img: 0 })}
         onStep={(delta) =>
-          setLightbox((current) =>
-            items.length ? (current + delta + items.length) % items.length : -1,
-          )
+          setLightbox((current) => {
+            if (current.work < 0 || !items.length) return current
+            const work = items[current.work]
+            const nextImg = current.img + delta
+            if (nextImg >= 0 && nextImg < work.files.length) {
+              return { work: current.work, img: nextImg }
+            }
+            const nextWork = (current.work + delta + items.length) % items.length
+            return {
+              work: nextWork,
+              img: delta > 0 ? 0 : items[nextWork].files.length - 1,
+            }
+          })
         }
       />
     </section>

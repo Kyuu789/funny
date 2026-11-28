@@ -23,7 +23,7 @@ export default function ImageCard({ item, index, onOpen }: Props) {
         <div className="p-3.5">
           <div className="overflow-hidden bg-[#e6e4da]">
             <img
-              src={imageUrl(item.file)}
+              src={imageUrl(item.files[0])}
               alt={item.alt}
               loading="lazy"
               decoding="async"
@@ -37,7 +37,10 @@ export default function ImageCard({ item, index, onOpen }: Props) {
             <p className="mt-1.5 text-[12.5px] leading-[1.9] tracking-[.09em] text-ink-faint">
               {item.description}
             </p>
-            <p className="mt-1 text-[11px] tracking-[.18em] text-gold">{item.date}</p>
+            <p className="mt-1 text-[11px] tracking-[.18em] text-gold">
+              {item.date}
+              {item.files.length > 1 ? ` · ${item.files.length} 张` : ''}
+            </p>
           </div>
         </div>
       </PaperCard>
