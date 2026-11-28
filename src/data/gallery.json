@@ -1,64 +1,28 @@
 {
   "items": [
     {
-      "id": "hebei-housemate-1",
+      "id": "bald-attic-1",
       "files": [
-        "hebei-housemate-1.webp"
+        "bald-attic-1.webp"
       ],
-      "title": "河北舍友生存图鉴",
-      "category": "hebei",
-      "categoryLabel": "河北",
+      "title": "七层阁楼",
+      "category": "bald",
+      "categoryLabel": "秃头",
       "date": "2026.11.28",
-      "description": "极限尺码、宿舍地震、大牌平替、螺蛳粉、声浪王者、五次换乘。",
-      "alt": "粉蓝手账风漫画：戴蓝色老鼠帽的女生六格分镜——极限小码穿搭、宿舍地震、大牌平替、螺蛳粉、和平精英喊麦、五次换乘回家"
+      "description": "月租 850，直播公司加油。",
+      "alt": "阁楼房间内，长发女生俯身指着双屏代码，男生戴眼镜坐在电竞椅上，墙上贴着「七层阁楼 月租850 170cm 打工人 直播公司 加油」"
     },
     {
-      "id": "hebei-housemate-2",
+      "id": "bald-attic-2",
       "files": [
-        "hebei-housemate-2.webp"
+        "bald-attic-2.webp"
       ],
-      "title": "河北舍友生存图鉴 2",
-      "category": "hebei",
-      "categoryLabel": "河北",
+      "title": "六个男生一间阁楼",
+      "category": "bald",
+      "categoryLabel": "秃头",
       "date": "2026.11.28",
-      "description": "桨板落水、洗澡马拉松、电动车爆胎、高铁无座、聚拢内衣、水漫金山。",
-      "alt": "手账风漫画续篇：六格分镜——独墅湖桨板、宿舍洗澡马拉松、和安徽室友骑电动车、高铁五小时无座、买聚拢内衣、宿舍垃圾水漫金山"
-    },
-    {
-      "id": "fisher-life-1",
-      "files": [
-        "fisher-life-1.webp"
-      ],
-      "title": "渔民生活 · 壹",
-      "category": "fisher",
-      "categoryLabel": "渔民",
-      "date": "2026.11.28",
-      "description": "码头早市上，两条嗓子先打了一架。",
-      "alt": "渔港码头的鱼市，穿蓝白工装的女孩与黑衣男人手指对方互相对吼，周围渔民围观，背景是渔船与红旗"
-    },
-    {
-      "id": "fisher-life-2",
-      "files": [
-        "fisher-life-2.webp"
-      ],
-      "title": "渔民生活 · 贰",
-      "category": "fisher",
-      "categoryLabel": "渔民",
-      "date": "2026.11.28",
-      "description": "吵完了，秤还没收，人先抱上了。",
-      "alt": "同一处鱼市，女孩与男人拥抱亲吻，旁边渔民笑着鼓掌，鱼箱与渔船在背景里"
-    },
-    {
-      "id": "fisher-life-3",
-      "files": [
-        "fisher-life-3.webp"
-      ],
-      "title": "渔民生活 · 叁",
-      "category": "fisher",
-      "categoryLabel": "渔民",
-      "date": "2026.11.28",
-      "description": "这一竿下去，海都惊了。",
-      "alt": "女孩在海边码头飞身抛竿，一条大鱼腾空跃出水面，水花四溅，远处是渔船与山坡房屋"
+      "description": "为了生活，一起睡地板。",
+      "alt": "昏暗阁楼里，光头男生抱头崩溃坐在电脑前，桌上散落头发、能量饮料，身后多个男生挤在地板被褥上"
     },
     {
       "id": "boot-creed-1",
@@ -107,6 +71,90 @@
       "files": [
         "bullfrog-home.webp"
       ]
+    },
+    {
+      "id": "fisher-life-5",
+      "files": [
+        "fisher-life-5.webp"
+      ],
+      "title": "台州渔村：一铲子下去",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "粪坑没炸明白，新房先没了。",
+      "alt": "渔村废墟前的女孩自拍，手持铁锹满脸泥点，身后是坍塌的三层楼房、围观村民与晾晒渔网，远处渔船与海岛"
+    },
+    {
+      "id": "fisher-life-4",
+      "files": [
+        "fisher-life-4.webp"
+      ],
+      "title": "日常四格",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "回村盖大房子、草莓蛋糕、无畏契约连败、班委报表。",
+      "alt": "四格漫画：刷到自建房梦想、宿舍吃草莓蛋糕、宿舍打无畏契约战败、班委向周哥汇报班级台账"
+    },
+    {
+      "id": "fisher-life-1",
+      "files": [
+        "fisher-life-1.webp"
+      ],
+      "title": "渔民生活 · 壹",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "码头早市上，两条嗓子先打了一架。",
+      "alt": "渔港码头的鱼市，穿蓝白工装的女孩与黑衣男人手指对方互相对吼，周围渔民围观，背景是渔船与红旗"
+    },
+    {
+      "id": "fisher-life-2",
+      "files": [
+        "fisher-life-2.webp"
+      ],
+      "title": "渔民生活 · 贰",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "吵完了，秤还没收，人先抱上了。",
+      "alt": "同一处鱼市，女孩与男人拥抱亲吻，旁边渔民笑着鼓掌，鱼箱与渔船在背景里"
+    },
+    {
+      "id": "fisher-life-3",
+      "files": [
+        "fisher-life-3.webp"
+      ],
+      "title": "渔民生活 · 叁",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "这一竿下去，海都惊了。",
+      "alt": "女孩在海边码头飞身抛竿，一条大鱼腾空跃出水面，水花四溅，远处是渔船与山坡房屋"
+    },
+    {
+      "id": "hebei-housemate-1",
+      "files": [
+        "hebei-housemate-1.webp"
+      ],
+      "title": "河北舍友生存图鉴",
+      "category": "hebei",
+      "categoryLabel": "河北",
+      "date": "2026.11.28",
+      "description": "极限尺码、宿舍地震、大牌平替、螺蛳粉、声浪王者、五次换乘。",
+      "alt": "粉蓝手账风漫画：戴蓝色老鼠帽的女生六格分镜——极限小码穿搭、宿舍地震、大牌平替、螺蛳粉、和平精英喊麦、五次换乘回家"
+    },
+    {
+      "id": "hebei-housemate-2",
+      "files": [
+        "hebei-housemate-2.webp"
+      ],
+      "title": "河北舍友生存图鉴 2",
+      "category": "hebei",
+      "categoryLabel": "河北",
+      "date": "2026.11.28",
+      "description": "桨板落水、洗澡马拉松、电动车爆胎、高铁无座、聚拢内衣、水漫金山。",
+      "alt": "手账风漫画续篇：六格分镜——独墅湖桨板、宿舍洗澡马拉松、和安徽室友骑电动车、高铁五小时无座、买聚拢内衣、宿舍垃圾水漫金山"
     },
     {
       "id": "forest-fog",

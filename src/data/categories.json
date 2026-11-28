@@ -1,6 +1,10 @@
 {
   "image": [
     {
+      "id": "bald",
+      "label": "秃头"
+    },
+    {
       "id": "niuwa",
       "label": "牛蛙"
     },
