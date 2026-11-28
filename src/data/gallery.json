@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "fisher-life-1",
+      "files": [
+        "fisher-life-1.webp"
+      ],
+      "title": "渔民生活 · 壹",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "码头早市上，两条嗓子先打了一架。",
+      "alt": "渔港码头的鱼市，穿蓝白工装的女孩与黑衣男人手指对方互相对吼，周围渔民围观，背景是渔船与红旗"
+    },
+    {
+      "id": "fisher-life-2",
+      "files": [
+        "fisher-life-2.webp"
+      ],
+      "title": "渔民生活 · 贰",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "吵完了，秤还没收，人先抱上了。",
+      "alt": "同一处鱼市，女孩与男人拥抱亲吻，旁边渔民笑着鼓掌，鱼箱与渔船在背景里"
+    },
+    {
+      "id": "fisher-life-3",
+      "files": [
+        "fisher-life-3.webp"
+      ],
+      "title": "渔民生活 · 叁",
+      "category": "fisher",
+      "categoryLabel": "渔民",
+      "date": "2026.11.28",
+      "description": "这一竿下去，海都惊了。",
+      "alt": "女孩在海边码头飞身抛竿，一条大鱼腾空跃出水面，水花四溅，远处是渔船与山坡房屋"
+    },
+    {
       "id": "boot-creed-1",
       "files": [
         "boot-creed-1.webp"
