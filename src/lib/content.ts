@@ -25,6 +25,9 @@ export const assetUrl = (path: string) =>
 
 export const imageUrl = (file: string) => assetUrl(`images/${file}`)
 
+/** 列表卡片用小尺寸缩略图，进灯箱再取原图，弱网下也能一下铺满 */
+export const imageThumbUrl = (file: string) => assetUrl(`images/thumbs/${file}`)
+
 /** 备用图源：GitHub Pages 在国内常常拉图很慢，失败时切到 jsDelivr */
 export const imageFallbackUrl = (file: string) =>
   `https://testingcf.jsdelivr.net/gh/Kyuu789/funny@main/public/images/${file}`

@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import PaperCard from './PaperCard'
-import { imageFallbackUrl, imageUrl } from '../lib/content'
+import { imageFallbackUrl, imageThumbUrl } from '../lib/content'
 import type { GalleryItem } from '../lib/types'
 
 interface Props {
@@ -23,7 +23,7 @@ export default function ImageCard({ item, index, onOpen }: Props) {
         <div className="p-3.5">
           <div className="overflow-hidden bg-[#e6e4da]">
             <img
-              src={imageUrl(item.files[0])}
+              src={imageThumbUrl(item.files[0])}
               alt={item.alt}
               onError={(event) => {
                 const img = event.currentTarget
