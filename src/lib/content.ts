@@ -25,6 +25,10 @@ export const assetUrl = (path: string) =>
 
 export const imageUrl = (file: string) => assetUrl(`images/${file}`)
 
+/** 备用图源：GitHub Pages 在国内常常拉图很慢，失败时切到 jsDelivr */
+export const imageFallbackUrl = (file: string) =>
+  `https://testingcf.jsdelivr.net/gh/Kyuu789/funny@main/public/images/${file}`
+
 export const galleryItems: GalleryItem[] = galleryData.items
 
 /**

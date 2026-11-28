@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import PaperCard from './PaperCard'
-import { imageUrl } from '../lib/content'
+import { imageFallbackUrl, imageUrl } from '../lib/content'
 import type { GalleryItem } from '../lib/types'
 
 interface Props {
@@ -25,6 +25,13 @@ export default function ImageCard({ item, index, onOpen }: Props) {
             <img
               src={imageUrl(item.files[0])}
               alt={item.alt}
+              onError={(event) => {
+                const img = event.currentTarget
+                if (!img.dataset.fallback) {
+                  img.dataset.fallback = '1'
+                  img.src = imageFallbackUrl(item.files[0])
+                }
+              }}
               loading="lazy"
               decoding="async"
               className="block w-full transition-transform duration-[1100ms] ease-[cubic-bezier(.2,.8,.2,1)] hover:scale-[1.04]"

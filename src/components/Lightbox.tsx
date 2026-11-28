@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { useCallback, useEffect } from 'react'
-import { imageUrl } from '../lib/content'
+import { imageFallbackUrl, imageUrl } from '../lib/content'
 import type { GalleryItem } from '../lib/types'
 
 interface Props {
@@ -70,6 +70,13 @@ export default function Lightbox({
             <img
               src={imageUrl(current.files[imgIndex])}
               alt={current.alt}
+              onError={(event) => {
+                const img = event.currentTarget
+                if (!img.dataset.fallback) {
+                  img.dataset.fallback = '1'
+                  img.src = imageFallbackUrl(current.files[imgIndex])
+                }
+              }}
               className="max-h-[72vh] max-w-full object-contain shadow-[0_30px_70px_rgba(0,0,0,.45)]"
             />
             <figcaption className="text-center text-[#FAFDF7]">
