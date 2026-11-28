@@ -1,24 +1,46 @@
 {
   "items": [
     {
-      "id": "boot-creed",
+      "id": "boot-creed-1",
       "files": [
-        "boot-creed-1.webp",
-        "boot-creed-2.webp",
+        "boot-creed-1.webp"
+      ],
+      "title": "行不改「鞋」· 壹",
+      "category": "niuwa",
+      "categoryLabel": "牛蛙",
+      "date": "2026.11.28",
+      "description": "老爹鞋在下流泪，靴子在上称神。",
+      "alt": "怀抱棕色长靴的女人立于云海圣光之中，天使吹号，哭泣的老爹鞋雕像仰望"
+    },
+    {
+      "id": "boot-creed-2",
+      "files": [
+        "boot-creed-2.webp"
+      ],
+      "title": "行不改「鞋」· 贰",
+      "category": "niuwa",
+      "categoryLabel": "牛蛙",
+      "date": "2026.11.28",
+      "description": "曾经老爹鞋是全世界，现在靴子就是命。",
+      "alt": "左右对照漫画：左边抱着手臂坐在老爹鞋墙前，右边抱着长靴满屏爱心"
+    },
+    {
+      "id": "boot-creed-3",
+      "files": [
         "boot-creed-3.webp"
       ],
-      "title": "行不改「鞋」",
-      "category": "comic",
-      "categoryLabel": "漫画",
+      "title": "行不改「鞋」· 叁",
+      "category": "niuwa",
+      "categoryLabel": "牛蛙",
       "date": "2026.11.28",
-      "description": "老爹鞋退场，靴子登基；行不改名，坐不改鞋。",
-      "alt": "三个画面：神明般抱着长靴的女人与哭泣的老爹鞋雕像、老爹鞋到靴子的蜕变对照、靴子加冕与老爹鞋葬礼的分镜漫画"
+      "description": "靴子加冕，老爹鞋出殡，最后一步踏碎旧信仰。",
+      "alt": "五格分镜漫画：抱靴、加冕、课堂发梦、老爹鞋葬礼、踏碎旧鞋的变身"
     },
     {
       "id": "bullfrog-home",
       "title": "牛蛙之家",
-      "category": "room",
-      "categoryLabel": "室内",
+      "category": "niuwa",
+      "categoryLabel": "牛蛙",
       "date": "2026.11.28",
       "description": "沙发上抱着靴子的人，把整个下午都抱住了。",
       "alt": "卡通风格的温馨客厅，紫色沙发与格子毯，满墙相框、木楼梯与暖黄台灯，沙发上的女人抱着棕色长靴，周围飘着粉色爱心",
