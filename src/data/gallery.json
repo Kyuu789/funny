@@ -155,66 +155,6 @@
       "date": "2026.11.28",
       "description": "桨板落水、洗澡马拉松、电动车爆胎、高铁无座、聚拢内衣、水漫金山。",
       "alt": "手账风漫画续篇：六格分镜——独墅湖桨板、宿舍洗澡马拉松、和安徽室友骑电动车、高铁五小时无座、买聚拢内衣、宿舍垃圾水漫金山"
-    },
-    {
-      "id": "forest-fog",
-      "title": "雾里的森林",
-      "category": "forest",
-      "categoryLabel": "森林",
-      "date": "2026.11.26",
-      "description": "早上六点二十，雾还没有散，树把自己藏了一半。",
-      "alt": "低饱和奶油绿的浓雾森林，远处树影朦胧，清晨柔光穿过枝叶",
-      "files": [
-        "forest-fog.webp"
-      ]
-    },
-    {
-      "id": "cloud-meadow",
-      "title": "云霞落进草坡",
-      "category": "dream",
-      "categoryLabel": "梦境",
-      "date": "2026.11.24",
-      "description": "粉色掉进绿色里，也没有人觉得不对。",
-      "alt": "粉色云霞低垂的梦境草坡，淡绿草地与远山，柔和pastel色调",
-      "files": [
-        "cloud-meadow.webp"
-      ]
-    },
-    {
-      "id": "mist-path",
-      "title": "清晨的小径",
-      "category": "light",
-      "categoryLabel": "云与光",
-      "date": "2026.11.22",
-      "description": "走进去的时候会想，前面应该有人在等我。",
-      "alt": "薄雾中的森林小径，逆光穿过树干，草地泛着柔和光斑",
-      "files": [
-        "mist-path.webp"
-      ]
-    },
-    {
-      "id": "candy-dream",
-      "title": "糖纸里的云",
-      "category": "dream",
-      "categoryLabel": "梦境",
-      "date": "2026.11.19",
-      "description": "把糖吃完，纸留着，云就住进去了。",
-      "alt": "浅蓝与奶油绿渐变的糖纸质透明质感画面，漂浮的白色小云朵与光点",
-      "files": [
-        "candy-dream.webp"
-      ]
-    },
-    {
-      "id": "window-morning",
-      "title": "窗台与远处的树",
-      "category": "light",
-      "categoryLabel": "云与光",
-      "date": "2026.11.15",
-      "description": "窗玻璃是暖的，远处的树还在雾里。",
-      "alt": "晨雾中的窗台，奶白窗框与远处朦胧树影，淡绿光线落在石台",
-      "files": [
-        "window-morning.webp"
-      ]
     }
   ]
 }
