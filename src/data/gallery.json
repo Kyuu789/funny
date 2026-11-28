@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "hebei-housemate-1",
+      "files": [
+        "hebei-housemate-1.webp"
+      ],
+      "title": "河北舍友生存图鉴",
+      "category": "hebei",
+      "categoryLabel": "河北",
+      "date": "2026.11.28",
+      "description": "极限尺码、宿舍地震、大牌平替、螺蛳粉、声浪王者、五次换乘。",
+      "alt": "粉蓝手账风漫画：戴蓝色老鼠帽的女生六格分镜——极限小码穿搭、宿舍地震、大牌平替、螺蛳粉、和平精英喊麦、五次换乘回家"
+    },
+    {
+      "id": "hebei-housemate-2",
+      "files": [
+        "hebei-housemate-2.webp"
+      ],
+      "title": "河北舍友生存图鉴 2",
+      "category": "hebei",
+      "categoryLabel": "河北",
+      "date": "2026.11.28",
+      "description": "桨板落水、洗澡马拉松、电动车爆胎、高铁无座、聚拢内衣、水漫金山。",
+      "alt": "手账风漫画续篇：六格分镜——独墅湖桨板、宿舍洗澡马拉松、和安徽室友骑电动车、高铁五小时无座、买聚拢内衣、宿舍垃圾水漫金山"
+    },
+    {
       "id": "fisher-life-1",
       "files": [
         "fisher-life-1.webp"
