@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "id": "bullfrog-home",
+      "file": "bullfrog-home.webp",
+      "title": "牛蛙之家",
+      "category": "room",
+      "categoryLabel": "室内",
+      "date": "2026.11.28",
+      "description": "沙发上抱着靴子的人，把整个下午都抱住了。",
+      "alt": "卡通风格的温馨客厅，紫色沙发与格子毯，满墙相框、木楼梯与暖黄台灯，沙发上的女人抱着棕色长靴，周围飘着粉色爱心"
+    },
+    {
       "id": "forest-fog",
       "file": "forest-fog.webp",
       "title": "雾里的森林",

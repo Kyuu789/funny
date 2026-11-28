@@ -2,7 +2,8 @@
   "image": [
     { "id": "dream", "label": "梦境" },
     { "id": "forest", "label": "森林" },
-    { "id": "light", "label": "云与光" }
+    { "id": "light", "label": "云与光" },
+    { "id": "room", "label": "室内" }
   ],
   "article": [
     { "id": "short", "label": "短篇" },
